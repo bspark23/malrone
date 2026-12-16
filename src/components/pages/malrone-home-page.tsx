@@ -535,7 +535,7 @@ export default function MalroneHomePage() {
               fill
               className="object-cover"
             />
-            <div className="absolute right-[-46px] bottom-9 flex min-w-[245px] flex-col p-[24px_28px] bg-[#03106d] text-[#b9c5d6] text-[11px] leading-[1.6] max-md:right-[18px] max-md:bottom-[-28px]">
+            <div className="absolute right-[-46px] bottom-9 flex min-w-[245px] flex-col p-[24px_28px] bg-[#03106d] text-[#b9c5d6] text-[11px] leading-[1.6] rounded-2xl max-md:right-[18px] max-md:bottom-[-28px]">
               <span className="text-white text-[17px] font-medium">{content.capabilities.imageCaption.highlight}</span>
               {content.capabilities.imageCaption.text}
             </div>
