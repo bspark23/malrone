@@ -27,7 +27,7 @@ export default function MalroneContactPage() {
         name: formData.name,
         email: formData.email,
         phone: formData.phone,
-        company: formData.service,
+        subject: formData.service || 'General Inquiry',
         message: formData.message
       });
       if (response.success) {
