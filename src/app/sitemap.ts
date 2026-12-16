@@ -26,8 +26,15 @@ function collectInternalHrefs(links: Link[]): string[] {
 }
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const content = await ContentService.getContent();
-  const siteUrl = (content?.systemSettings?.siteUrl || 'http://localhost:3000').replace(
+  let content;
+  try {
+    content = await ContentService.getContent();
+  } catch (error) {
+    // Fallback when API is not available during build
+    content = null;
+  }
+  
+  const siteUrl = (content?.systemSettings?.siteUrl || 'https://malrone.com.ng').replace(
     /\/+$/,
     '',
   );

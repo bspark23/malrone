@@ -392,7 +392,7 @@ export default function MalroneHomePage() {
             ) : (
               <>
                 <strong className="text-[#03106d] text-[42px] font-medium tracking-[-0.05em]">
-                  <CountingNumber end={parseInt(metric.value)} suffix={metric.value.includes('+') ? '+' : ''} />
+                  <CountingNumber end={parseInt(metric.value || '0')} suffix={metric.value?.includes('+') ? '+' : ''} />
                 </strong>
                 <span className="mt-[5px] text-[#697488] text-[11px] tracking-[0.08em] uppercase">{metric.label}</span>
               </>
