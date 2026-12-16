@@ -230,10 +230,10 @@ export default function MalroneHomePage() {
   
   // Fetch blog posts from API
   const { data: blogData } = useSWR('/blog?limit=3', () => 
-    blogAPI.getAllPosts({ page: 1, limit: 3 })
+    blogAPI.getBlogs({ page: 1, limit: 3 })
   );
 
-  const blogPosts = blogData?.data || [];
+  const blogPosts = blogData?.blogs || [];
 
   // Use default content if API data is not available yet
   const content = siteContent || {
