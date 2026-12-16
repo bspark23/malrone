@@ -1,0 +1,188 @@
+{
+  "site": {
+    "name": "Malrone Consolidated Limited",
+    "tagline": "Innovate more. Achieve more.",
+    "description": "One accountable partner for engineering, construction, fabrication and marine logistics across Sub-Saharan Africa.",
+    "email": "info@malrone.com.ng",
+    "phone": "+234 703 357 8650",
+    "foundedYear": 1997
+  },
+  "hero": {
+    "eyebrow": {
+      "text": "Indigenous engineering excellence",
+      "suffix": "Since 1997"
+    },
+    "heading": "Innovate more.",
+    "headingOutline": "Achieve more.",
+    "description": "One accountable partner for engineering, construction, fabrication and marine logistics across Sub-Saharan Africa.",
+    "cta": {
+      "primary": {
+        "text": "Explore our expertise",
+        "link": "#services"
+      },
+      "secondary": {
+        "text": "Discover Malrone",
+        "link": "#about"
+      }
+    },
+    "rail": ["Precision", "Safety", "Local value"]
+  },
+  "metrics": [
+    {
+      "value": "29",
+      "label": "Years of experience"
+    },
+    {
+      "value": "03",
+      "label": "Integrated service lines"
+    },
+    {
+      "value": "03",
+      "label": "Strategic locations"
+    },
+    {
+      "highlight": true,
+      "label": "Built for demanding environments",
+      "description": "From high-altitude works to offshore operations"
+    }
+  ],
+  "about": {
+    "sectionNumber": "01",
+    "sectionTitle": "About Malrone",
+    "eyebrow": "Engineering with accountability",
+    "heading": "Complex challenges.",
+    "headingEmphasis": "Precisely delivered.",
+    "leadText": "Malrone Consolidated Limited is an indigenous engineering company delivering EPC and leasing solutions across complex engineering, infrastructure development and marine logistics.",
+    "bodyText": "We combine advanced engineering methods, strict quality controls and a highly skilled local workforce to deliver projects safely, on time and within budget. From design to delivery, every assignment is guided by precision, accountability and lasting local value.",
+    "ctaText": "Why clients choose Malrone"
+  },
+  "services": {
+    "sectionNumber": "02",
+    "sectionTitle": "Services & solutions",
+    "eyebrow": "One partner. Eight capabilities.",
+    "heading": "Built to deliver from concept to operation.",
+    "description": "Our capabilities work independently or as one integrated solution—reducing handoffs, improving accountability and keeping complex work moving.",
+    "items": [
+      {
+        "icon": "building",
+        "title": "Civil & Building Construction",
+        "description": "Heavy infrastructure, structural foundations, bridges and turnkey industrial facilities."
+      },
+      {
+        "icon": "tools",
+        "title": "Mechanical & Electrical",
+        "description": "Industrial electrical grids, HVAC, power systems, instrumentation and complex piping networks."
+      },
+      {
+        "icon": "plant",
+        "title": "Water & Sewage Treatment",
+        "description": "Design, fabrication and commissioning of industrial effluent, sewage and drinking water plants."
+      },
+      {
+        "icon": "fabrication",
+        "title": "Structural Fabrication",
+        "description": "High-tolerance steel works, pressure vessels, skids, manifolds and custom oilfield components."
+      },
+      {
+        "icon": "scaffold",
+        "title": "Scaffolding Services",
+        "description": "BS/EN-compliant systems and certified erectors for high-altitude and offshore construction."
+      },
+      {
+        "icon": "marine",
+        "title": "Marine Vessels & Houseboats",
+        "description": "Houseboats, security vessels, tugs and barges built for swamp, creek and offshore operations."
+      },
+      {
+        "icon": "crane",
+        "title": "Heavy Equipment Leasing",
+        "description": "Cranes, earthmovers, piling rigs and specialist oilfield machinery maintained to global standards."
+      }
+    ],
+    "cta": {
+      "eyebrow": "Have a complex brief?",
+      "heading": "Let's engineer the right solution.",
+      "buttonText": "Talk to our team"
+    }
+  },
+  "capabilities": {
+    "sectionNumber": "03",
+    "sectionTitle": "Why Malrone",
+    "eyebrow": "The confidence to deliver",
+    "heading": "Local insight. International standards.",
+    "leadText": "We pair engineering depth with the capacity to build, fabricate and lease under one roof.",
+    "imageCaption": {
+      "highlight": "Safety first",
+      "text": "Every site. Every shift."
+    },
+    "checklistItems": [
+      "Integrated EPC delivery with one accountable team",
+      "Strict quality controls and safety-first execution",
+      "A highly skilled local workforce",
+      "Marine and swamp operating capability",
+      "BS/EN-compliant scaffolding and certified erectors",
+      "Coverage from Port Harcourt to Lagos"
+    ]
+  },
+  "vision": {
+    "sectionNumber": "04",
+    "sectionTitle": "Our direction",
+    "quote": "To be the most trusted indigenous partner for complex engineering, infrastructure development and marine logistics in Sub-Saharan Africa.",
+    "note": {
+      "label": "Our vision",
+      "text": "Recognised for safety, precision and sustainable local value."
+    }
+  },
+  "values": {
+    "sectionNumber": "05",
+    "sectionTitle": "What guides us",
+    "eyebrow": "Our core values",
+    "heading": "The standard behind every decision.",
+    "description": "The way we work matters as much as what we deliver. These principles shape our relationships, our processes and our performance.",
+    "items": [
+      {
+        "number": "01",
+        "name": "Transparency",
+        "text": "Open communication, accountable decisions and fair dealing with every client, partner and team."
+      },
+      {
+        "number": "02",
+        "name": "Innovation",
+        "text": "Advanced engineering methods and fresh thinking applied to complex project challenges."
+      },
+      {
+        "number": "03",
+        "name": "Technology",
+        "text": "Modern equipment and systems that improve precision, safety and delivery on every project."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Build with confidence",
+    "heading": "Your next project starts with a conversation.",
+    "description": "Tell us what you need to achieve. Our team will bring the engineering, assets and accountability to move it forward.",
+    "email": "info@malrone.com.ng",
+    "phone": "+234 703 357 8650"
+  },
+  "footer": {
+    "tagline": "Innovate more. Achieve more.",
+    "locations": [
+      {
+        "name": "Head office",
+        "address": "#202, G.U. Ake Road, Eligbolo, Eliozu, Port Harcourt, Rivers State, Nigeria"
+      },
+      {
+        "name": "Lagos",
+        "address": "#8B, Ogbunike Street, Lekki Phase 1, Lagos"
+      }
+    ],
+    "navigation": [
+      { "text": "About us", "link": "#about" },
+      { "text": "Services", "link": "#services" },
+      { "text": "Capabilities", "link": "#capabilities" },
+      { "text": "Contact", "link": "#contact" }
+    ],
+    "copyright": "Malrone Consolidated Limited",
+    "taglineBottom": "Engineering progress across Sub-Saharan Africa"
+  }
+}
