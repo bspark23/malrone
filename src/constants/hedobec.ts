@@ -36,7 +36,18 @@ export const HEDOBEC_INDUSTRIES = [
   },
 ];
 
-export const HEDOBEC_SERVICES = [
+interface ServiceItem {
+  slug: string;
+  title: string;
+  summary: string;
+  description: string;
+  href: string;
+  image: string;
+  features: string[];
+  deliverables: string[];
+}
+
+export const HEDOBEC_SERVICES: ServiceItem[] = [
   {
     slug: 'civil-construction',
     title: 'Civil & Building Construction',
