@@ -437,7 +437,7 @@ export default function MalroneHomePage() {
             <p className="mt-6 text-[#6b7586] text-[14px] leading-[1.85]">{content.about.bodyText}</p>
             <Link
               href="#capabilities"
-              className="inline-flex items-center gap-[9px] mt-[34px] pb-[5px] border-b border-[#03106d] text-[#03106d] text-[13px] font-medium rounded-full"
+              className="inline-flex items-center gap-[9px] mt-[34px] px-7 py-4 border-2 border-[#03106d] text-[#03106d] text-[13px] font-medium rounded-full hover:bg-[#03106d] hover:text-white transition-colors"
             >
               {content.about.ctaText} <Icon name="arrow" className="size-4" />
             </Link>
