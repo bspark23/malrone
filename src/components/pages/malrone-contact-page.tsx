@@ -86,8 +86,8 @@ export default function MalroneContactPage() {
             fill
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3afa] via-[#03106de0] to-[#03106d38]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020a36b8] to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3ad9] via-[#03106d99] to-[#03106d1a]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#020a3680] to-transparent" />
           <div className="absolute inset-0 opacity-20 bg-[linear-gradient(#ffffff29_1px,transparent_1px),linear-gradient(90deg,#ffffff29_1px,transparent_1px)] bg-[length:84px_84px]" />
           
           <div className="relative z-[2] malrone-section py-28">
@@ -288,7 +288,7 @@ export default function MalroneContactPage() {
             {/* Map Placeholder */}
             <div className="relative h-[400px] rounded-2xl overflow-hidden bg-[#d5dee9]">
               <Image
-                src="/assets/malrone-office.webp"
+                src="/images/team-3.webp"
                 alt="Malrone office location"
                 fill
                 className="object-cover"

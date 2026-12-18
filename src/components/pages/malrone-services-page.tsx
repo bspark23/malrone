@@ -58,7 +58,7 @@ export default function MalroneServicesPage() {
       title: "Civil & Building Construction",
       description: "Heavy infrastructure, structural foundations, bridges and turnkey industrial facilities — from greenfield site development to complex civil works built to last.",
       tags: ["Deep foundations", "Reinforced concrete", "Industrial buildings", "Earth retention"],
-      image: "/assets/safety-capability.webp"
+      image: "/images/service-1.webp"
     },
     {
       icon: "tools",
@@ -67,7 +67,7 @@ export default function MalroneServicesPage() {
       title: "Mechanical & Electrical",
       description: "Industrial electrical grids, HVAC, power systems, instrumentation and piping — designed, procured, installed and tested to international standards.",
       tags: ["Power distribution", "HVAC", "Instrumentation"],
-      image: "/assets/malrone-office.webp"
+      image: "/images/service-2.webp"
     },
     {
       icon: "plant",
@@ -76,7 +76,7 @@ export default function MalroneServicesPage() {
       title: "Water & Sewage Treatment",
       description: "Turnkey effluent, sewage and drinking-water plants from concept to commissioning — engineered to meet discharge and reliability standards.",
       tags: ["Clarification", "Filtration", "Biological treatment"],
-      image: "/assets/safety-capability.webp"
+      image: "/images/service-3.webp"
     },
     {
       icon: "fabrication",
@@ -85,7 +85,7 @@ export default function MalroneServicesPage() {
       title: "Structural Fabrication",
       description: "High-tolerance steel works, pressure vessels to ASME standards, process skids, pipe spools and manifolds — with full material traceability.",
       tags: ["Pressure vessels", "Process skids", "Pipe spools"],
-      image: "/assets/malrone-office.webp"
+      image: "/images/service-4.webp"
     },
     {
       icon: "scaffold",
@@ -94,7 +94,7 @@ export default function MalroneServicesPage() {
       title: "Scaffolding Services",
       description: "BS/EN-compliant system scaffolds and suspended access, erected by CISRS-certified personnel for construction, maintenance and shutdowns.",
       tags: ["System scaffold", "Suspended access", "Offshore-ready"],
-      image: "/assets/safety-capability.webp"
+      image: "/images/service-5.webp"
     },
     {
       icon: "marine",
@@ -103,7 +103,7 @@ export default function MalroneServicesPage() {
       title: "Marine Vessels & Houseboats",
       description: "Steel-hulled houseboats, security vessels, tugs and barges designed and built for swamp, creek and offshore operations in Nigerian waters.",
       tags: ["Houseboats", "Crew & security boats", "Barges"],
-      image: "/assets/malrone-office.webp"
+      image: "/images/service-6.webp"
     },
     {
       icon: "crane",
@@ -112,7 +112,7 @@ export default function MalroneServicesPage() {
       title: "Heavy Equipment Leasing",
       description: "Cranes, earthmovers, piling rigs and specialist oilfield machinery — maintained to global standards, with certified operators, for short- or long-term lease.",
       tags: ["Mobile cranes", "Earthmovers", "Piling rigs", "Certified operators"],
-      image: "/assets/safety-capability.webp"
+      image: "/images/service-7.webp"
     },
   ];
 
@@ -128,13 +128,13 @@ export default function MalroneServicesPage() {
       <section className="px-3 pt-6 md:px-4 md:pt-6">
         <div className="relative min-h-[640px] overflow-hidden rounded-[28px] bg-[#03106d] text-white md:rounded-[36px] lg:min-h-[600px]">
           <Image
-            src="/assets/safety-capability.webp"
+            src="/images/about-main.webp"
             alt="Malrone services"
             fill
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3afa] via-[#03106de0] to-[#03106d38]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020a36b8] to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3ad9] via-[#03106d99] to-[#03106d1a]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#020a3680] to-transparent" />
           <div className="absolute inset-0 opacity-20 bg-[linear-gradient(#ffffff29_1px,transparent_1px),linear-gradient(90deg,#ffffff29_1px,transparent_1px)] bg-[length:84px_84px]" />
           
           <div className="relative z-[2] malrone-section py-20">
@@ -288,6 +288,13 @@ export default function MalroneServicesPage() {
 
       {/* CTA Section with Form */}
       <section className="relative overflow-hidden py-[112px] bg-[#03106d] text-white max-md:py-[90px]">
+        <Image
+          src="/images/values-3.webp"
+          alt="Malrone team"
+          fill
+          className="object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#020a3af2] via-[#03106dd4] to-[#020a3af0]" />
         <div className="absolute inset-0 opacity-10 bg-[linear-gradient(#ffffff29_1px,transparent_1px),linear-gradient(90deg,#ffffff29_1px,transparent_1px)] bg-[length:84px_84px]" />
         
         <div className="relative malrone-section max-w-3xl mx-auto text-center">

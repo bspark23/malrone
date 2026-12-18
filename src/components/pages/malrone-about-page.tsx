@@ -38,13 +38,13 @@ export default function MalroneAboutPage() {
       <section className="px-3 pt-6 md:px-4 md:pt-6">
         <div className="relative min-h-[500px] overflow-hidden rounded-[28px] bg-[#03106d] text-white md:rounded-[36px]">
           <Image
-            src="/assets/malrone-office.webp"
+            src="/images/about-main.webp"
             alt="About Malrone"
             fill
             className="object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3afa] via-[#03106de0] to-[#03106d38]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020a36b8] to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3ad9] via-[#03106d99] to-[#03106d1a]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#020a3680] to-transparent" />
           <div className="absolute inset-0 opacity-20 bg-[linear-gradient(#ffffff29_1px,transparent_1px),linear-gradient(90deg,#ffffff29_1px,transparent_1px)] bg-[length:84px_84px]" />
           <div className="relative z-[2] malrone-section py-20">
             <p className="flex items-center gap-[14px] text-[#d6e5f1] text-[11px] font-semibold tracking-[0.17em] uppercase leading-[1.5]">
@@ -99,7 +99,7 @@ export default function MalroneAboutPage() {
             <div className="relative min-h-[610px] bg-white max-md:min-h-[450px] max-md:h-[450px]">
               <div className="absolute z-[-1] top-[-24px] left-[-24px] w-[42%] h-[46%] border-t-2 border-l-2 border-[#00a6d6]" />
               <Image
-                src="/assets/safety-capability.webp"
+                src="/images/about-grid-3.webp"
                 alt="Malrone branded safety helmets and protective equipment"
                 fill
                 className="object-cover"
@@ -164,6 +164,13 @@ export default function MalroneAboutPage() {
 
       {/* CTA Section */}
       <section className="relative grid min-h-[400px] place-items-center overflow-hidden text-white text-center bg-[#03106d]">
+        <Image
+          src="/images/values-2.webp"
+          alt="Malrone team"
+          fill
+          className="object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#020a3af2] via-[#03106dd4] to-[#020a3af0]" />
         <div className="absolute inset-0 opacity-10 bg-[linear-gradient(#ffffff29_1px,transparent_1px),linear-gradient(90deg,#ffffff29_1px,transparent_1px)] bg-[length:84px_84px]" />
         
         <div className="relative z-[2] flex max-w-[850px] flex-col items-center p-[80px_40px]">

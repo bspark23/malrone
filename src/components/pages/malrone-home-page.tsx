@@ -70,7 +70,7 @@ function HeroSlider({ content }: { content: any }) {
   
   const slides = [
     {
-      image: "/assets/safety-capability.webp",
+      image: "/images/hero-slide-1.webp",
       eyebrow: content.hero.eyebrow.text,
       suffix: content.hero.eyebrow.suffix,
       heading: content.hero.heading,
@@ -78,7 +78,7 @@ function HeroSlider({ content }: { content: any }) {
       description: content.hero.description,
     },
     {
-      image: "/assets/malrone-office.webp",
+      image: "/images/hero-slide-2.webp",
       eyebrow: "Engineering excellence",
       suffix: "Since 1997",
       heading: "Build with",
@@ -86,7 +86,7 @@ function HeroSlider({ content }: { content: any }) {
       description: "Delivering complex engineering projects across Sub-Saharan Africa with strict quality controls and safety-first execution.",
     },
     {
-      image: "/assets/safety-capability.webp",
+      image: "/images/hero-slide-3.webp",
       eyebrow: "One accountable partner",
       suffix: "EPC + Leasing",
       heading: "Integrated",
@@ -125,8 +125,8 @@ function HeroSlider({ content }: { content: any }) {
             fill
             priority={index === 0}
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3afa] via-[#03106de0] to-[#03106d38]" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#020a36b8] to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#010a3ad9] via-[#03106d99] to-[#03106d1a]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#020a3680] to-transparent" />
         </div>
       ))}
 
@@ -424,10 +424,10 @@ export default function MalroneHomePage() {
             {/* About Images Grid */}
             <div className="grid grid-cols-2 gap-4 mt-8">
               <div className="relative h-[180px] rounded-xl overflow-hidden">
-                <Image src="/assets/safety-capability.webp" alt="Malrone facility" fill className="object-cover" />
+                <Image src="/images/about-grid-1.webp" alt="Malrone facility" fill className="object-cover" />
               </div>
               <div className="relative h-[180px] rounded-xl overflow-hidden">
-                <Image src="/assets/malrone-office.webp" alt="Malrone office" fill className="object-cover" />
+                <Image src="/images/about-grid-2.webp" alt="Malrone office" fill className="object-cover" />
               </div>
             </div>
           </div>
@@ -469,7 +469,17 @@ export default function MalroneHomePage() {
         </div>
         
         <div className="relative malrone-section grid grid-cols-4 mt-[68px] border-t border-l border-[#ffffff26] max-lg:grid-cols-2 max-md:grid-cols-1">
-          {content.services.items.map((service, index) => (
+          {content.services.items.map((service, index) => {
+            const serviceImages = [
+              '/images/service-1.webp',
+              '/images/service-2.webp', 
+              '/images/service-3.webp',
+              '/images/service-4.webp',
+              '/images/service-5.webp',
+              '/images/service-6.webp',
+              '/images/service-7.webp'
+            ];
+            return (
             <Link
               key={index}
               href={`/services/${service.title.toLowerCase().replace(/\s+&\s+/g, '-').replace(/\s+/g, '-')}`}
@@ -478,7 +488,7 @@ export default function MalroneHomePage() {
               {/* Service Image - Always Visible */}
               <div className="relative h-[180px] overflow-hidden">
                 <Image 
-                  src="/assets/safety-capability.webp" 
+                  src={serviceImages[index] || serviceImages[0]} 
                   alt={service.title}
                   fill
                   className="object-cover group-hover:scale-110 transition-transform duration-500"
@@ -500,7 +510,8 @@ export default function MalroneHomePage() {
                 </span>
               </div>
             </Link>
-          ))}
+          )})}
+
           
           <article className="flex flex-col items-start justify-center min-h-[400px] p-[30px] bg-[#00a6d6] hover:bg-[#08b3e3] border-r border-b border-[#ffffff26] rounded-2xl transition-colors">
             <p className="flex items-center gap-[14px] text-[#00255e] text-[11px] font-semibold tracking-[0.17em] uppercase leading-[1.5]">
@@ -530,7 +541,7 @@ export default function MalroneHomePage() {
           <div className="relative min-h-[610px] bg-[#f2f5f9] max-md:min-h-[450px] max-md:h-[450px]">
             <div className="absolute z-[-1] top-[-24px] left-[-24px] w-[42%] h-[46%] border-t-2 border-l-2 border-[#00a6d6]" />
             <Image
-              src="/assets/safety-capability.webp"
+              src="/images/capabilities-main.webp"
               alt="Malrone branded safety helmets and protective equipment"
               fill
               className="object-cover"
@@ -567,7 +578,7 @@ export default function MalroneHomePage() {
       {/* Vision Section */}
       <section className="relative overflow-hidden py-[105px] bg-gradient-to-br from-[#03106dfa] to-[#0f3591f5] text-white">
         <Image
-          src="/assets/malrone-office.webp"
+          src="/images/values-1.webp"
           alt=""
           fill
           className="object-cover mix-blend-overlay opacity-50"
@@ -648,10 +659,10 @@ export default function MalroneHomePage() {
 
         <div className="grid md:grid-cols-2 gap-8">
           {[
-            { title: "Industrial Fabrication Facility", category: "Civil Construction", image: "/assets/safety-capability.webp" },
-            { title: "Marine Logistics Terminal", category: "Marine Operations", image: "/assets/malrone-office.webp" },
-            { title: "Water Treatment Plant", category: "Process Engineering", image: "/assets/safety-capability.webp" },
-            { title: "Offshore Platform Support", category: "Marine & Fabrication", image: "/assets/malrone-office.webp" }
+            { title: "Industrial Fabrication Facility", category: "Civil Construction", image: "/images/project-1.webp" },
+            { title: "Marine Logistics Terminal", category: "Marine Operations", image: "/images/service-2.webp" },
+            { title: "Water Treatment Plant", category: "Process Engineering", image: "/images/service-3.webp" },
+            { title: "Offshore Platform Support", category: "Marine & Fabrication", image: "/images/service-4.webp" }
           ].map((project, i) => (
             <motion.div
               key={i}
@@ -757,7 +768,7 @@ export default function MalroneHomePage() {
       {/* Contact Section */}
       <section className="relative grid min-h-[570px] place-items-center overflow-hidden text-white text-center" id="contact">
         <Image
-          src="/assets/malrone-office.webp"
+          src="/images/team-1.webp"
           alt="Malrone reception office"
           fill
           className="object-cover"
